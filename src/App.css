@@ -1,0 +1,55 @@
+
+.app-container {
+  background: #f7f9fc;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+.terms-container {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 25px 30px;
+  background: #ffffff;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.7;
+}
+
+
+.terms-container h1 {
+  text-align: center;
+  color: #040004;
+  margin-bottom: 10px;
+}
+
+.terms-container h2 {
+  margin-top: 25px;
+  color: #722d7b;
+  font-size: 20px;
+}
+
+.divider {
+  border: none;
+  height: 2px;
+  background: #e0e0e0;
+  margin: 20px 0;
+}
+.terms-container p,
+.terms-container ul {
+  margin-bottom: 15px;
+  color: #333;
+}
+
+.terms-container ul {
+  padding-left: 20px;
+}
+
+.terms-container a {
+  color: #007bff;
+  text-decoration: none;
+}
+
+.terms-container a:hover {
+  text-decoration: underline;
+}
